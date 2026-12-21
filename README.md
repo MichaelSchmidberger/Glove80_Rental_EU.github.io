@@ -17,7 +17,7 @@ Choose your keyboard and switches:
 Each rental includes:
 
 - Switch tester with 15 switches. [View keyboard configurations and switch specifications](https://michaelschmidberger.github.io/Glove80_Rental_EU.github.io/switches.html)
-- [Photo Gallery](Photos/Gallery.md)
+- [Glove80 Photos](Photos/Glove80.md) · [Go60 Photos](Photos/Go60.md) · [Accessoires Photos](Photos/Accessoires.md)
 - Large assortment of keycaps (materials, profiles, shapes, black & white)  
 - Multiple USB cables
 - Travel / protection case

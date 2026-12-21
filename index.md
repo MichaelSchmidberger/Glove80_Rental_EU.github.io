@@ -5,18 +5,18 @@ Try before you buy – complete, risk‑managed, and hassle‑free inside German
 **All-in 14‑Day Test Bundle (Value ≈ 600 €):**
 Choose your keyboard and switches:
 
-- [Glove80](https://www.moergo.com/collections/glove80-keyboards) ergonomic split keyboard. Available switches:
+- [Glove80](https://www.moergo.com/collections/glove80-keyboards) ergonomic split keyboard. Available switches ([Glove80 Photos](Photos/Glove80.md)):
   - Cherry Blossom
   - Plum Blossom 
   - Golden Kiwi
-- [Go60](https://www.moergo.com/collections/go60-keyboards) compact split keyboard with palm rest
+- [Go60](https://www.moergo.com/collections/go60-keyboards) compact split keyboard with palm rest ([Go60 Photos](Photos/Go60.md)). Available Switches:
   - Cherry Blossom
   - Plum Blossom 
 - **Combo from 2027:** Rent one Glove80 and one Go60 together for **60 € for 14 days**.
 
 Each rental includes:
 - Switch tester with 15 switches. [View keyboard configurations and switch specifications](switches.html)
-- Photos:  [Photo Gallery](Photos/Gallery.md)
+- [Accessoires Photos](Photos/Accessoires.md)
 - Large assortment of keycaps (materials, profiles, shapes, black & white)  
 - Multiple USB cables
 - Travel / protection case
@@ -36,7 +36,13 @@ Each rental includes:
 
 Both rates include outbound and return shipping in Germany. A 10 USD discount code is included for a Glove80 purchase after the rental.
 
-## 3. Simple Process (Step by Step)
+## 3. Customer Testimonials
+
+> Michael is a really easy-going and polite guy, and the whole process was simple and hassle-free.
+
+[Read all testimonials](Testimonials.md)
+
+## 4. Simple Process (Step by Step)
 1. Send a short request (e.g. “14 days starting 5 Nov”).
 2. Receive confirmation of provisional availability.
 3. Transfer the confirmed amount (deposit + rental) to lock in the slot. The reservation is final once payment is received.
@@ -53,7 +59,7 @@ Both rates include outbound and return shipping in Germany. A 10 USD discount co
 7. Pack securely, attach label, drop off / hand over.
 8. Deposit reimbursed within 5 bank days after inspection (normal wear is fine).
 
-## 4. Payment Options
+## 5. Payment Options
 All amounts include the first 14 days and the refundable deposit. The two-keyboard combo is available from 2027.
 
 ### Option 1 – SEPA Bank Transfer (Preferred, No Fees)
@@ -84,43 +90,43 @@ PayPal's fee is added to the upfront amount. It is approximately 15 € for one 
 | Paypal.me direct link | [paypal.me/MiSchmidberger](https://www.paypal.com/paypalme/mischmidberger) |
 | Amount | About 560 € for one keyboard or 860 € plus the PayPal fee for both |
 
-## 5. Proper Keycap Handling (Important – Prevent Damage)
+## 6. Proper Keycap Handling (Important – Prevent Damage)
 When removing keycaps: **Press and hold the key switch stem down while gently pulling the keycap upward.**  
 Detailed illustrated guidance (especially for German layout experimentation):  
 [Glove 80 Replacing Keycaps & Layout Suggestions (German users)](https://michaelschmidberger.github.io/Glove80_Rental_EU.github.io/Replacing%20Keycaps/Glove%2080%20Replacing%20Keycaps%20%26%20Layout%20suggestions)
 
-## 6. Booking Message Template
+## 7. Booking Message Template
 You can copy/paste:  
 “Hello Michael, I’d like to book [Glove80 / Go60 / both from 2027] for 14 days starting [date]. My preferred switches are [switches for each keyboard]. I will pay via [SEPA / PayPal F&F / PayPal G&S]. Shipping address: [full address].”
 
-## 7. Shipping
+## 8. Shipping
 - Outbound + return shipping (Germany) included in rental fee.
 - Pickup in person possible (by arrangement).
 - Return label arrives a few days before your end date (email or Discord). Already prepaid—just pack and send.
 
-## 8. Deposit & Reimbursement
+## 9. Deposit & Reimbursement
 - Refundable deposit: 500 € for one keyboard or 800 € for both.
 - Refunded within 5 bank days after safe return & inspection.
 - Normal cosmetic wear is acceptable; missing / damaged components may reduce refund proportionally (transparent communication guaranteed).
 
-## 9. Extensions & Changes
+## 10. Extensions & Changes
 - Need extra days? Notify as early as possible (before Day 12 ideally).
 - From day 15, each additional day costs 1 € for one keyboard or 2 € for both. Pay by transfer or deduct the extension from the deposit refund.
 - Early return possible (no partial refund of base fee, as logistics & opportunity cost are fixed).
 
-## 10. Trust & References
+## 11. Trust & References
 References from prior renters are available upon request (just ask).  
 I am responsive and transparent—reach out anytime.
 
-## 11. FAQ
+## 12. FAQ
 For answers to frequently asked questions, please see: [FAQ](FAQ.md)
 
-## 12. Good Practice During Your Trial
+## 13. Good Practice During Your Trial
 - Avoid eating directly over the keyboard.
 - Store unused keycaps/switch testers in their bags.
 - Keep original packing materials for easy, safe return.
 
-## 13. Contact
+## 14. Contact
 Don't hesitate to ask me anything that helps you in your journey towards a better typing experience.
 
 - Email: [Michael.Schmidberger@gmail.com](mailto:Michael.Schmidberger@gmail.com)  
@@ -129,7 +135,7 @@ Don't hesitate to ask me anything that helps you in your journey towards a bette
 Fast replies are typical.
 Don't hesitate to ask me anything that helps you in your journey towards a better typing experience. I am passionate about keyboards & typing and my goal is to help as many people as possible become more efficient with their keyboard and prevent injuries (i.e. establish healthy habits)
 
-## 14. German Summary (Kurzübersicht auf Deutsch)
+## 15. German Summary (Kurzübersicht auf Deutsch)
 **Glove80 oder Go60 für 14 Tage (inkl. Hin- & Rückversand in Deutschland): 45 € + 500 € Kaution (insgesamt 545 € vorab).**  
 **Kombi ab 2027: 1 × Glove80 und 1 × Go60 für 14 Tage: 60 € + 800 € Kaution (insgesamt 860 € vorab).**
 
@@ -143,7 +149,7 @@ Kaution: Rücküberweisung innerhalb von 5 Banktagen nach Eingang & Prüfung.
 Keycaps vorsichtig abziehen (Switch gedrückt halten!).  
 Fragen? Einfach melden per E-Mail oder Discord.
 
-## 15. Call to Action
+## 16. Call to Action
 Ready to experience the Glove 80 properly—without guesswork?  
 Send your desired start date now and secure your testing slot.
 ---
