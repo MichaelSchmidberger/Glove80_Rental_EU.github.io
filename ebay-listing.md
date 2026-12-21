@@ -23,7 +23,8 @@ Moergo Glove80 Go60 Ergonomische Tastatur Demo Testservice Deutschland EU
 <h3>Ablauf:</h3>
 <ol>
 <li>Kontaktieren Sie mich über eBay-Nachrichten für Details zum Testverlauf</li>
-<li>Preis: 545€ (beinhaltet 45€ Servicegebühr, Rest wird nach ordnungsgemäßer Rückgabe erstattet)</li>
+<li>Glove80 oder Go60: 45 € für die ersten 14 Tage + 500 € erstattbare Kaution = 545 € vorab</li>
+<li>Kombi ab 2027 (Glove80 + Go60): 60 € für die ersten 14 Tage + 800 € erstattbare Kaution = 860 € vorab</li>
 <li>Sie erhalten das Testpaket vollständig</li>
 <li>Testen Sie ausgiebig in Ihrer gewohnten Arbeitsumgebung</li>
 <li>Rücksendung versichert</li>
@@ -31,7 +32,7 @@ Moergo Glove80 Go60 Ergonomische Tastatur Demo Testservice Deutschland EU
 </ol>
 
 <h3>Verlängerung:</h3>
-<p>Benötigen Sie mehr Zeit? Nur <strong>1€ pro zusätzlichem Tag</strong></p>
+<p>Ab dem 15. Tag: <strong>1 € pro Tag für eine Tastatur oder 2 € für beide zusammen.</strong></p>
 
 <h3>Ihre Vorteile:</h3>
 <ul>
@@ -89,7 +90,8 @@ Moergo Glove80 Go60 Ergonomic Keyboard Demo Test Service Germany EU
 <h3>Process:</h3>
 <ol>
 <li>Contact me via eBay messages for test process details</li>
-<li>Price: 545€ (includes 45€ service fee, remainder refunded after proper return)</li>
+<li>Glove80 or Go60: 45 € for the first 14 days + 500 € refundable deposit = 545 € upfront</li>
+<li>Combo from 2027 (Glove80 + Go60): 60 € for the first 14 days + 800 € refundable deposit = 860 € upfront</li>
 <li>You receive the complete test package</li>
 <li>Test extensively in your usual work environment</li>
 <li>Insured return shipping</li>
@@ -97,7 +99,7 @@ Moergo Glove80 Go60 Ergonomic Keyboard Demo Test Service Germany EU
 </ol>
 
 <h3>Extension:</h3>
-<p>Need more time? Only <strong>1€ per additional day</strong></p>
+<p>From day 15: <strong>1 € per day for one keyboard or 2 € for both.</strong></p>
 
 <h3>Your Benefits:</h3>
 <ul>

@@ -1,13 +1,24 @@
-# Glove 80 Premium Test Rental  
+# Glove80 and Go60 Premium Test Rental
 Try before you buy – complete, risk‑managed, and hassle‑free inside Germany & the European Union
 
 ## 1. What You Get (High-Value Package)
 **All-in 14‑Day Test Bundle (Value ≈ 600 €):**
-- Glove 80 ergonomic split keyboard (both halves, fully functional)
-- Switch tester: 15 Kailh low‑profile switch types  
-  ➡️ Details & photos: [Switch & Keycap Spreadsheet](https://docs.google.com/spreadsheets/d/1QJszu-rnmIEtVyBiQqmqkUYhwVx2hHf4/edit?usp=sharing) · [Photo Gallery](https://drive.google.com/drive/folders/1aTVMSclvwQ6MWrxKdXa-s_PTiJp6sbbs?usp=drive_link)
+
+Choose your keyboard and switches:
+
+- [Glove80](https://www.moergo.com/collections/glove80-keyboards) ergonomic split keyboard:
+  - Cherry Blossom
+  - Plum Blossom
+  - Golden Kiwi
+- [Go60](https://www.moergo.com/collections/go60-keyboards) compact split keyboard with palm rest:
+  - Cherry Blossom
+  - Plum Blossom
+
+Each rental includes:
+
+- Switch tester with 15 switches. [View keyboard configurations and switch specifications](https://michaelschmidberger.github.io/Glove80_Rental_EU.github.io/switches.html)
+- [Photo Gallery](Photos/Gallery.md)
 - Large assortment of keycaps (materials, profiles, shapes, black & white)  
-  ➡️ Same links as above
 - Multiple USB cables
 - Travel / protection case
 - Prepaid return shipping label (no extra cost)

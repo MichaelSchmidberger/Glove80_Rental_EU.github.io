@@ -24,26 +24,27 @@ Sie überlegen, sich eine **Moergo Glove80** oder **Go60** ergonomische Split-Ta
 ---
 
 ### 💰 Konditionen:
-**Preis: 545€** (45€ Mietgebühr + 500€ erstattbare Kaution)
+**Glove80 oder Go60: 545 € vorab** (45 € für die ersten 14 Tage + 500 € erstattbare Kaution)
 
-- Die **45€ Mietgebühr** deckt den ersten Testzeitraum (empfohlen: 2-4 Wochen)
-- Die **500€ Kaution** erhalten Sie innerhalb von 5 Werktagen nach ordnungsgemäßer Rückgabe zurück
-- **Verlängerung möglich:** nur 1€ pro zusätzlichem Tag
+**Kombi ab 2027 (Glove80 + Go60): 860 € vorab** (60 € für die ersten 14 Tage + 800 € erstattbare Kaution)
+
+- Die Kaution erhalten Sie innerhalb von 5 Werktagen nach ordnungsgemäßer Rückgabe zurück.
+- **Verlängerung ab dem 15. Tag:** 1 € pro Tag für eine Tastatur oder 2 € für beide zusammen.
 
 ---
 
 ### 🔄 So funktioniert's:
 1. **Anfrage stellen:** Kontaktieren Sie mich über Kleinanzeigen-Nachrichten
-2. **Zahlung:** 545€ per Überweisung oder PayPal (Freunde & Familie)
+2. **Zahlung:** 545 € für eine Tastatur oder 860 € für beide per Überweisung oder PayPal (Freunde & Familie)
 3. **Versand:** Sie erhalten das komplette Testpaket versichert per DHL
 4. **Testen:** Probieren Sie in Ruhe alle Switches, Keycaps und Einstellungen aus
 5. **Rücksendung:** Nutzen Sie das vorausbezahlte Rücksendeetikett (liegt bei)
-6. **Erstattung:** Nach Erhalt und Prüfung bekommen Sie Ihre 500€ Kaution zurück
+6. **Erstattung:** Nach Erhalt und Prüfung bekommen Sie Ihre Kaution zurück.
 
 ---
 
 ### ⭐ Ihre Vorteile:
-• **Keine Eile:** Testen Sie so lange, wie Sie möchten (1€/Tag Verlängerung)  
+• **Keine Eile:** Sie können den Testzeitraum verlängern.
 • **Switch-Vielfalt:** 15 verschiedene Switches zum direkten Vergleich  
 • **Keycap-Optionen:** Verschiedene Profile (MBK, CFX, Chicago Steno) und Materialien  
 • **Neigungswinkel:** Probieren Sie verschiedene Tenting-Einstellungen aus  
