@@ -6,7 +6,7 @@ Moergo Glove80 & Go60 mieten - Ergonomische Tastatur testen
 ---
 
 ## BESCHREIBUNG (Für Kleinanzeigen kopieren):
-**Premium Ergonomische Tastaturen mieten und ausgiebig testen**
+**Glove80 und Go60 Ergonomische Tastaturen mieten und ausgiebig testen**
 
 Sie überlegen, sich eine **Moergo Glove80** oder **Go60** ergonomische Split-Tastatur anzuschaffen, sind sich aber noch nicht sicher? Ich biete Ihnen die Möglichkeit, diese hochwertigen Tastaturen so lange zu mieten und zu testen, wie Sie möchten – bevor Sie eine Kaufentscheidung treffen.
 
